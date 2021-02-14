@@ -42,25 +42,3 @@ With the explosive growth of submissions to AI-related conferences, many interes
 The goal of this project would be to analyse the discourse structure of a corpus of open vs closed reviews (e.g. reviews for an OpenReview hosted ICML vs reviews for a pre-OpenReview hosted ICML). We would use and extend a system like https://convokit.infosci.cornell.edu/. We would compare the discourses in the two corpora and look at the outcomes for papers. 
 
 The open review system data will be provided by the OpenReview team (e.g., ICLR reviews) at UMass, and the other review data will come from https://www.aclweb.org/anthology/N18-1149/. After getting both open and closed review data, the students will use the system mentioned above to check the difference in the discourse structure of these two corpora.
-
-
-# Data Sources:
-* Open Review python API
-  * ICLR conference 2018-2021
-
-  * NeurIPS, ICML workshop papers
-
-* PeerRead: (extraction code)
-
-  * NeurIPS 2013-2017 accepted papers
-    * How will we compare paper outcomes with discourse structure if rejected papers are not available?
-  * ACL, CoNLL small subset
-
-* Rebuttal paper:
-  * ACL 2018 : 4k reviews -> but not publicly available (contact authors?)
-
-* Argument mining paper: AMPERE
-  * Annotated data for ICLR 2017, 2018
-  * Unlabeled data for 718 UAI reviews
-
-* Directly contact the openreview team for data from other conferences with permission from area chairs, etc.?
