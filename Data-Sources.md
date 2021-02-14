@@ -1,4 +1,3 @@
-# Data Sources:
 * Open Review python API
   * ICLR conference 2018-2021
 
