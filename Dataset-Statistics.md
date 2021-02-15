@@ -1,12 +1,12 @@
 ## ICLR Conferences
 
-| Year | Total Submissions | Accepted | Rejected | Invite to Workshop | Accept (Oral) | Accept (Poster) | Accept (Spotlight) |
-|------|------------------:|---------:|---------:|-------------------:|--------------:|----------------:|-------------------:|
-| 2017 |               490 |      198 |      245 |                 47 |            15 |             183 |                  0 |
-| 2018 |               911 |      336 |      486 |                 89 |            23 |             313 |                  0 |
-| 2019 |              1419 |      502 |      917 |                  0 |            24 |             478 |                  0 |
-| 2020 |              2213 |      687 |     1526 |                  0 |            48 |             531 |                108 |
-| 2021 |              2595 |      860 |     1735 |                  0 |            53 |             693 |                114 |
+| Year | Submissions | Reviews | Accepted | Rejected | Invite to Workshop | Accept (Oral) | Accept (Poster) | Accept (Spotlight) |
+|------|------------:|--------:|---------:|---------:|-------------------:|--------------:|----------------:|-------------------:|
+| 2017 |         490 |    1522 |      198 |      245 |                 47 |            15 |             183 |                  0 |
+| 2018 |         911 |    2967 |      336 |      486 |                 89 |            23 |             313 |                  0 |
+| 2019 |        1419 |    4764 |      502 |      917 |                  0 |            24 |             478 |                  0 |
+| 2020 |        2213 |    7775 |      687 |     1526 |                  0 |            48 |             531 |                108 |
+| 2021 |        2595 |   11508 |      860 |     1735 |                  0 |            53 |             693 |                114 |
 
 
 ## ICLR 2020
@@ -21,22 +21,22 @@
 
 
 ### Number of reviews per rating
-| Rating         |  Count (# Reviews)|
-|----------------|-------:|
-| 1: Reject      |   1264 | 
-| 3: Weak Reject |   3168 |
-| 6: Weak Accept |   2492 |
-| 8: Accept      |    851 |
+| Rating         |  Count (# Reviews)| Mean Length (# Tokens)  |
+|----------------|------------------:|------------------------:|
+| 1: Reject      |              1264 |              512.048259 |
+| 3: Weak Reject |              3168 |              492.805871 |
+| 6: Weak Accept |              2492 |              444.935393 |
+| 8: Accept      |               851 |              461.246769 |
 
 
 
 ### Number of reviews per experience level
-| Experience Assessment                             | Count (# Reviews) |
-|---------------------------------------------------|------------------:|
-| I have published in this field for several years. |   1451 |
-| I have published one or two papers in this area.  |   2661 |
-| I have read many papers in this area.             |   2556 |
-| I do not know much about this area.               |   1107 |
+| Experience Assessment                             | Count (# Reviews) | Mean Length (# Tokens)  |
+|---------------------------------------------------|------------------:|------------------------:|
+| I have published in this field for several years. |              1451 |              512.455548 |
+| I have published one or two papers in this area.  |              2661 |              523.033446 |
+| I have read many papers in this area.             |              2556 |              454.408059 |
+| I do not know much about this area.               |              1107 |              372.995483 |
 
 
 #### Percentage of reviews with 'Weak Accept' ratings sharply decreases as experience increases
@@ -64,12 +64,12 @@
 |                                                   | 8: Accept       |   144             |      9.92% |
 
 ### Number of reviews per reading level
-| Reading thoroughness level                                                          | Count (# Reviews) |
-|-------------------------------------------------------------------------------------|------------------:|
-| I read the paper at least twice and used my best judgement in assessing the paper.  |  4192 |
-| I read the paper thoroughly.                                                        |  2782 |
-| I made a quick assessment of this paper.                                            |   625 |
-| N/A                                                                                 |   176 |
+| Reading thoroughness level                                                          | Count (# Reviews) | Mean Length (# Tokens)  |
+|-------------------------------------------------------------------------------------|------------------:|------------------------:|
+| I read the paper at least twice and used my best judgement in assessing the paper.  |              4192 |              436.925334 |
+| I read the paper thoroughly.                                                        |              2782 |              581.402948 |
+| I made a quick assessment of this paper.                                            |               625 |              299.032000 |
+| N/A                                                                                 |               176 |              419.255682 |
 
 ## ICLR Workshop
 
