@@ -34,12 +34,19 @@
 
   * NeurIPS 2013-2017 accepted papers
     * How will we compare paper outcomes with discourse structure if rejected papers are not available?
-  * ACL, CoNLL small subset
+  * ACL, CoNLL small subset, only opted-in reviews
 
 * Rebuttal paper |
 [paper](https://www.aclweb.org/anthology/N19-1129/)  |
 [code](https://github.com/UKPLab/naacl2019-does-my-rebuttal-matter)  |
   * ACL 2018 : 4k reviews -> but not publicly available (contact authors?)
+  * 1542 papers (380 accepted, 1162 rejected)
+  * 85% reviewers and 31% authors opted-in
+  * Contact: 
+    * Yang Gao gao@ukp.informatik.tu-darmstadt.de
+    * Steffen Eger eger@aiphes.tu-darmstadt.de
+    * Ilia Kuznetsov
+
 
 * AMPERE: Argument mining paper |
 [paper](https://www.aclweb.org/anthology/N19-1219/) |
