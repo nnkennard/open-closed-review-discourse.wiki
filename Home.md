@@ -20,7 +20,7 @@
 * [Class website](https://sites.google.com/iesl.cs.umass.edu/compsci-696-ds-spring-2021/)
 * [Proposal draft](https://www.overleaf.com/2242649238tgdbcjjctfgn)
 * [Kanban board](https://app.zenhub.com/workspaces/umass-ds696---bloomberg-1---spring-2021-601f33d4434a06000e4fa24a/board?repos=335352917)
-
+* [Google Drive](https://drive.google.com/drive/folders/1qzOepQuLTnvqbHw8u-WUpjSAbTUN0fSr?usp=sharing)
 
 # Tasks
 * ~Neha: Set up github~
