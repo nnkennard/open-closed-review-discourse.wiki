@@ -1,5 +1,4 @@
 
-
 | Source                   | Description                               | Size (#papers) | Size (#reviews)  |
 |--------------------------|-------------------------------------------|---------------:|-----------------:|
 | PeerRead                 | ACL 2017                                  |            137 |              275 |
@@ -15,11 +14,15 @@
 |                          |                                           |                |                  |
 | APE                      | ICLR 2013-2020 (except 2015)              |                |             4764 |
 |                          |                                           |                |                  |
-| AMSR                     | ICLR 19/20, MIDL 19/20, AKBC 19/20, Graphics 20, NeuroAI 19| 3962 | 12135 |
+| AMSR                     | ICLR 19/20, MIDL 19/20, AKBC 19/20, Graphics 20, NeuroAI 19|   3962 |   12135 |
+|                          |                                           |                |                  |
+| CiteTracked              | NeurIPS 2013-2018                         |           3427 |            12260 |
 
 
+***
 
-## Details
+
+# Details
 * Open Review python API
   * ICLR conference 2013-2021
 
@@ -56,5 +59,9 @@
   * Annotated data 
   * Labels: Non-Arg, Pro, Con
   * Reviews from ICLR19/20, MIDL19/20, AKBC 19/20, Graphics20, NeuroAI19
+
+* CiteTracked  | [paper](http://ceur-ws.org/Vol-2414/paper12.pdf)  |
+  * Contains citation counts for all NeurIPS papers published up to 2018, (i.e., for 5 time spans 2013-18).
+  * Dataset: contact bplank@gmail.com or bplank@itu.dk
 
 * Directly contact the openreview team for data from other conferences with permission from area chairs, etc.?
