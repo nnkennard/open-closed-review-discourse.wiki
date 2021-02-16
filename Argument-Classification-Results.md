@@ -3,7 +3,7 @@ We trained three classifiers with AMPERE Dataset, 80% of propositions are used f
 
 The following are proposition classiﬁcation F1 scores.
 * Multi-layer Perceptron classifier
-![](file:///Users/lichenmei/Desktop/696DS/code/svm/result/MLP.png)
+![](https://files.slack.com/files-pri/T0D7ATQ6T-F01NJ4JTEEM/image.png)
 * SVM
 ![](file:///Users/lichenmei/Desktop/696DS/code/svm/result/SVM.jpg)
 * Random forest classifier
