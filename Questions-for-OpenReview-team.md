@@ -3,7 +3,7 @@ These are questions I sent to Celeste Martinez on the OpenReview team, and their
 > One of my students is trying to collect data from as many conferences and workshops as possible. She has been manually collecting the invitation URLs (to use with the get_notes function). Is there a list of these somewhere?
 
 She can do something like this:
-invitations = client.get_invitations(regex='.*/-/(Blind_)?Submission', expired=True)
+`invitations = client.get_invitations(regex='.*/-/(Blind_)?Submission', expired=True)`
 which will get her Submission/Blind Submission invitations. I am not sure if this will get her submission invitations for all conferences/workshops we have ever hosted ( I will check), but it's a good place to start.
 
 > Could you share an example of code to retrieve the edit history of a comment?
