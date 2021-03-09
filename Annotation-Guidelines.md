@@ -1,3 +1,8 @@
+What is a good review?
+ [ICML 2020 Reviewer Guidelines](https://icml.cc/Conferences/2020/ReviewerGuidelines)
+
+***
+
 Read each review and answer 10 questions about review quality:
 
 **1. Importance (1-5)**  
