@@ -80,7 +80,7 @@ Did the reviewer comment on the reproducibility of the results?
 4 = Discussed a lot   
 5 = Discussed extensively  
 
-**8. Global item (1-5)**  
+**9. Global item (1-5)**  
 How would you rate the quality of this review overall?
 
 1 = Poor   
@@ -90,8 +90,10 @@ How would you rate the quality of this review overall?
 5 = Excellent  
 
 
-**10. Meta-review mention (Yes / No)**  
+**10. Meta-review mention (1-4)**  
 Is this review mentioned in the meta-review?
 
-1 = Yes
-2 = No
+1 = Not at all
+2 = Yes, but meta-review disagrees with the review     
+3 = Yes, and meta-review neither agrees nor disagrees with the review     
+4 = Yes, and meta-review agrees with the review     
