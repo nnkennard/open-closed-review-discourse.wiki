@@ -93,7 +93,7 @@ How would you rate the quality of this review overall?
 **10. Meta-review mention (1-4)**  
 Is this review mentioned in the meta-review?
 
-1 = Not at all
+1 = Not at all     
 2 = Yes, but meta-review disagrees with the review     
 3 = Yes, and meta-review neither agrees nor disagrees with the review     
 4 = Yes, and meta-review agrees with the review     
