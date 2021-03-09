@@ -1,4 +1,4 @@
-Read each review and answer each of the 8 questions:
+Read each review and answer 10 questions about review quality:
 
 **1. Importance (1-5)**  
 Did the reviewer discuss the importance of the research question?  
@@ -23,7 +23,7 @@ Did the reviewer discuss the originality of the paper?
 Example: “The main contribution of this paper is to offer a convergence proof for minimizing sum fi(x) + g(x) where fi(x) is smooth, and g is nonsmooth, in an asynchronous setting. The problem is well-motivated; there is indeed no known work on this, in my knowledge .… There are two main theoretical results. Theorem 1 gives a convergence rate for the proposed algorithm, which is incrementally better than a previous result. Theorem 2 gives the rate for an asynchronous setting, which is more groundbreaking.”
 
 **3. Method (1-5)**  
-Did the reviewer clearly identify the strengths and weaknesses of the method (study design, data colletion and data analysis)?
+Did the reviewer clearly identify the strengths and weaknesses of the method (study design, data collection and data analysis)?
 
 1 = Not at all  
 2 =   
@@ -69,6 +69,15 @@ Did the reviewer comment on the author’s interpretation of the results?
 2 = Discussed a little   
 3 = Discussed some   
 4 = Discussed a lot   
+5 = Discussed extensively
+
+**8. Reproducibility of results (1-5)**  
+Did the reviewer comment on the reproducibility of the results?
+
+1 = Not at all    
+2 = Discussed a little   
+3 = Discussed some   
+4 = Discussed a lot   
 5 = Discussed extensively  
 
 **8. Global item (1-5)**  
@@ -79,3 +88,10 @@ How would you rate the quality of this review overall?
 3 = Good  
 4 = Very good    
 5 = Excellent  
+
+
+**10. Meta-review mention (Yes / No)**  
+Is this review mentioned in the meta-review?
+
+1 = Yes
+2 = No
