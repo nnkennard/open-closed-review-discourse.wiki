@@ -2,11 +2,11 @@
 
 - [ ] 5. Constructiveness:
   - [ ] Does it justify the overall scores given?
-  - [ ] Does it have vague language?
+  - [x] Does it have vague language? (Q: 4)
   - [x] Is the review based on a very superficial reading of the paper? (Q: 3,4,6,7,8)
   - [ ] Does the review ask for impossible things?
   - [ ] Is it clear about - “can the author's response influence your scores and how?”
-  - [ ] Is the review kind? Does it highlight points of agreement before criticizing? 
+  - [x] Is the review kind? Does it highlight points of agreement before criticizing? (Q: 3)
 
 - [ ] 6. Evidence:
   - [x] Are the claims of the reviewer backed up by evidence? (Q: 6)
