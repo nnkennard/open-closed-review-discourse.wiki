@@ -1,6 +1,11 @@
 ## Resources
-- [Detailed guidelines for each point on the likert scale](https://bmcmedresmethodol.biomedcentral.com/articles/10.1186/s12874-019-0688-x/tables/2)
-- [Review Quality Index](https://www.sciencedirect.com/science/article/pii/S0895435699000475?via%3Dihub)
+- [Detailed guidelines for each point (1-5) on the likert scale](https://bmcmedresmethodol.biomedcentral.com/articles/10.1186/s12874-019-0688-x/tables/2)
+- [Explanations and examples of the quality domains](https://bmcmedresmethodol.biomedcentral.com/articles/10.1186/s12874-019-0688-x/tables/5)
+- [Van Rooyen's Review Quality Index](https://www.sciencedirect.com/science/article/pii/S0895435699000475)
+  - [Example usage of this RQI in psychiatry journal peer reviews](https://www.sciencedirect.com/science/article/pii/S1876201821000551)
+- Survey of Review quality assessment tools
+  - https://bmcmedresmethodol.biomedcentral.com/articles/10.1186/s12874-019-0688-x
+  - https://www.sciencedirect.com/science/article/pii/S0268401218304857
 
 ***
 
