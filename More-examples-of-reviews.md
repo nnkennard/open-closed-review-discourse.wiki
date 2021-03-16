@@ -1,3 +1,9 @@
+## Resources
+- [Detailed guidelines for each point on the likert scale](https://bmcmedresmethodol.biomedcentral.com/articles/10.1186/s12874-019-0688-x/tables/2)
+- [Review Quality Index](https://www.sciencedirect.com/science/article/pii/S0895435699000475?via%3Dihub)
+
+***
+
 ## Questions
 
 - [ ] 5. Constructiveness:
