@@ -37,7 +37,7 @@ References
 - [Preoţiuc-Pietro et al. ACL 2015](https://www.aclweb.org/anthology/W15-1203/) The Role of Personality, Age and Gender in Tweeting about Mental Illnesses
 - [Hedging word list](https://github.com/aproko/hedge_nn)
 - [Loughran-McDonald Sentiment Word Lists](https://sraf.nd.edu/textual-analysis/resources/) For financial applications specifically
-- Casual Inference
+- Causal Inference
   - [Veitch 2020](https://arxiv.org/abs/1905.12741) Adapting Text Embeddings for Causal Inference
     - https://github.com/rpryzant/causal-bert-pytorch
     - https://github.com/vveitch/causal-text-embeddings-tf2
