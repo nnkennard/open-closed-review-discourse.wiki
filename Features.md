@@ -17,7 +17,6 @@ What features can we calculate for all reviews from ICLR, NeurIPS, ACL, CoNLL, N
     - [ ] Concrete evidence for claims - e.g. Fig. 5.7, Section 2, Citations
       - maybe by counting number  or citation tokens? 
     - [ ] Sentiment - positive / negative words
-  - [ ] PDTB parser -> discourse relation between review argument and rebuttal response
   - [ ] Author response length
   - [ ] Aspect tags, counts
 
