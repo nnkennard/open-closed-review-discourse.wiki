@@ -4,7 +4,6 @@ What features can we calculate for all reviews from ICLR, NeurIPS, ACL, CoNLL, N
 
 - **Argument features**
   - [ ] Argument types, counts
-  - [ ] Argument sequences -> is EVAL followed by REF / REQ / FACT
 
 - **ConvoKit features**
   - [ ] Hypergraph
